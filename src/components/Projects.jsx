@@ -1,5 +1,4 @@
 import huntrShot from '../assets/huntr.webp'
-import pirataShot from '../assets/pirata.webp'
 import chessdayShot from '../assets/chessday.webp'
 import walangPasokShot from '../assets/walang-pasok.webp'
 
@@ -13,16 +12,6 @@ const PROJECTS = [
     url: 'https://akuraskurasa.github.io/huntr/',
     shot: huntrShot,
     alt: 'The Huntr apply page: a job-link field above the batch apply steps.',
-  },
-  {
-    name: 'Pirata',
-    category: 'Web App',
-    blurb:
-      'A free all-in-one student toolkit. PDF, image and media tools that run fully in the browser, so files never leave the device.',
-    stack: 'React · Vite · pdf-lib',
-    url: 'https://akuraskurasa.github.io/piratatools/',
-    shot: pirataShot,
-    alt: 'The Pirata home page: a search field over a grid of student tools.',
   },
   {
     name: 'ChessDay',
